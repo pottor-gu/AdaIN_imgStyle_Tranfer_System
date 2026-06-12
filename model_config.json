@@ -1,0 +1,14 @@
+{
+  "adain": {
+    "enabled": true,
+    "decoder_path": "D:/Code/code/python/1/AdaIN_style_transfer/models/adain/decoder.pth",
+    "vgg_path": "D:/Code/code/python/1/AdaIN_style_transfer/models/adain/vgg_normalised.pth",
+    "device": "CPU"
+  },
+  "dualstylegan": {
+    "enabled": true,
+    "generator_path": "D:\\Code\\code\\python\\1\\combined_style_transfer\\checkpoint\\dualstylegan\\generator.pt",
+    "encoder_path": "D:\\Code\\code\\python\\1\\combined_style_transfer\\checkpoint\\dualstylegan\\encoder.pt"
+  },
+  "custom_models": []
+}
